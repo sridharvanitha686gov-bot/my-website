@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SS Creation</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f6f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 { color: #333; }
+        p { color: #555; }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            background-color: #0077b5;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover { background-color: red; }
+        .btn-green { background-color: green; }
+        .btn-light { background-color: lightgreen; color: black; }
+        .amutham { background-color: black; }
+
+        iframe {
+            width: 80%;
+            height: 400px;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        form {
+            background-color: #0077b5;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            margin: 20px auto;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: none;
+        }
+
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+
+        table {
+            margin: 30px auto;
+            border-collapse: collapse;
+            width: 60%;
+            background-color: white;
+        }
+
+        table, th, td { border: 1px solid #ccc; }
+
+        th {
+            background-color: #0077b5;
+            color: white;
+            padding: 10px;
+        }
+
+        td { padding: 10px; }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+    <p>My first website using HTML</p>
+
+    <a class="btn" href="https://chatgpt.com/" target="_blank">Visit ChatGPT</a>
+    <a class="btn" href="https://www.linkedin.com/in/sridhar-s-b7a05b32b/" target="_blank">Visit My LinkedIn</a>
+    <a class="btn amutham" href="https://www.amuthammasala.com/" target="_blank">Visit Amutham Masala</a>
+    <a class="btn" href="https://kathir.ac.in/" target="_blank">Visit KCE</a>
+
+    <h2>Login Section</h2>
+
+    <!-- FORM -->
+    <form id="loginForm">
+        <label>USERNAME:</label><br>
+        <input type="text" id="username" placeholder="Enter USERNAME" required><br>
+
+        <label>PASSWORD:</label><br>
+        <input type="password" id="password" placeholder="Enter PASSWORD" required><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>Website Inside iframe (Kathir)</h2>
+    <iframe src="https://kathir.ac.in"></iframe>
+
+    <table>
+        <tr>
+            <th>Month</th>
+            <th>Savings</th>
+            <th>Department</th>
+        </tr>
+        <tr>
+            <td>January</td>
+            <td>$100</td>
+            <td>IT</td>
+        </tr>
+        <tr>
+            <td>March</td>
+            <td>$150</td>
+            <td>Mechanical</td>
+        </tr>
+    </table>
+
+    <!-- LINK JS FILE -->
+    <script src="script.js"></script>
+</body>
+</html>
